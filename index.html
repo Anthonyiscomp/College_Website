@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Redwood Valley Lacrosse School</title>
+  <style>
+    /* --- Simple, readable styles --- */
+    :root {
+      --bg: #0f1420;
+      --surface: #162034;
+      --ink: #e8eef9;
+      --muted: #b8c4d9;
+      --accent: #7c4dff; /* change to your brand color if you like */
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    header.site {
+      padding: 18px 0;
+      border-bottom: 1px solid #22314f;
+      position: sticky;
+      top: 0;
+      background: var(--bg); /* ensure solid background when sticky */
+      z-index: 10;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand span.logo {
+      display: inline-grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent);
+    }
+
+    nav.links {
+      float: right;
+      display: flex;
+      gap: 10px;
+    }
+
+    nav.links a {
+      padding: 6px 10px;
+      border-radius: 8px;
+      color: var(--muted);
+    }
+
+    nav.links a:hover {
+      background: #1a2742;
+      color: var(--ink);
+    }
+
+    .hero {
+      padding: 28px 0;
+    }
+
+    .hero h1 {
+      margin: 8px 0 6px;
+      font-size: clamp(1.6rem, 4vw, 2.2rem);
+    }
+
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+
+    .cta {
+      margin-top: 12px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid #314469;
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+      font: inherit;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    section {
+      padding: 22px 0;
+      border-top: 1px solid #22314f;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.3rem;
+    }
+
+    p.lead {
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid #22314f;
+      border-radius: var(--radius);
+      padding: 14px;
+      margin: 10px 0;
+    }
+
+    ul.simple {
+      margin: 8px 0 0 18px;
+      padding-left: 18px;
+    }
+
+    /* Make .muted class actually use the muted color */
+    .muted {
+      color: var(--muted);
+    }
+
+    form .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #314469;
+      background: #0f1728;
+      color: var(--ink);
+      font: inherit;
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    footer {
+      padding: 22px 0 40px;
+      color: var(--muted);
+      border-top: 1px solid #22314f;
+      margin-top: 10px;
+    }
+
+    /* mobile */
+    @media (max-width: 760px) {
+      nav.links {
+        float: none;
+        margin-top: 10px;
+        flex-wrap: wrap;
+      }
+
+      form .row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="site">
+    <div class="wrap">
+      <div class="brand">
+        <span class="logo">🥍</span>
+        Redwood Valley Lacrosse School
+      </div>
+      <nav class="links" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#lacrosse">Lacrosse</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#tuition">Tuition</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div style="clear: both"></div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <p style="color:#9dd6c6; font-weight:700; letter-spacing:.06em; text-transform:uppercase;">
+        Simple Demo Template
+      </p>
+      <h1>Where Scholars Become Playmakers</h1>
+      <p>Small classes, supportive faculty, and a serious lacrosse culture. This is a clean starter page you can edit in VS Code.</p>
+      <div class="cta">
+        <a class="btn primary" href="#apply">Apply</a>
+        <a class="btn" href="#visit">Visit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <div class="card">
+        <p class="lead">
+          Redwood Valley is a small, career-focused college in Northern California. Replace this text with your real story.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs (3 quick cards) -->
+  <section id="programs">
+    <div class="wrap">
+      <h2>Programs</h2>
+      <div class="card">
+        <strong>Business</strong><br />
+        <span class="muted">Marketing • Ops • Analytics</span>
+      </div>
+      <div class="card">
+        <strong>Health</strong><br />
+        <span class="muted">Exercise Science • Nutrition</span>
+      </div>
+      <div class="card">
+        <strong>Computing</strong><br />
+        <span class="muted">CS • UX • Media</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lacrosse (two lists) -->
+  <section id="lacrosse">
+    <div class="wrap">
+      <h2>Lacrosse</h2>
+      <div class="card">
+        <strong>Facilities</strong>
+        <ul class="simple">
+          <li>Two practice fields + game stadium</li>
+          <li>Performance Lab &amp; Recovery</li>
+          <li>Film Room &amp; Analytics</li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Recruit Snapshot</strong>
+        <ul class="simple">
+          <li>Preferred GPA: 3.0+</li>
+          <li>Target Grad Years: 2026–2029</li>
+          <li>Athletic Aid: Partial to Full</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admissions (short timeline) -->
+  <section id="admissions">
+    <div class="wrap">
+      <h2>Admissions</h2>
+      <div class="card">
+        <ul class="simple">
+          <li><strong>Aug 1</strong> — Application opens</li>
+          <li><strong>Nov 15</strong> — Early Action</li>
+          <li><strong>Jan 15</strong> — Regular Decision</li>
+          <li><strong>Apr 1</strong> — Decisions</li>
+          <li><strong>May 1</strong> — Deposit deadline</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tuition (simple list) -->
+  <section id="tuition">
+    <div class="wrap">
+      <h2>Tuition</h2>
+      <div class="card">
+        <ul class="simple">
+          <li>Tuition: $28,900</li>
+          <li>Room &amp; Board: $14,600</li>
+          <li>Books &amp; Fees: $2,200</li>
+          <li><strong>Estimated Total: $45,700</strong></li>
+        </ul>
+        <p class="lead" style="margin-top:8px;">Replace these with official numbers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Apply (one simple form) -->
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact / Recruit Me</h2>
+      <div class="card" id="apply">
+        <form id="infoForm">
+          <div class="row">
+            <div>
+              <label for="name">Full Name</label>
+              <input id="name" name="name" placeholder="Taylor Jordan" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="taylor@example.com" required />
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="grad">Grad Year</label>
+              <select id="grad" name="grad">
+                <option>2026</option>
+                <option>2027</option>
+                <option>2028</option>
+                <option>2029</option>
+              </select>
+            </div>
+            <div>
+              <label for="position">Position</label>
+              <input id="position" name="position" placeholder="Midfield / Attack / Goalie" />
+            </div>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Share GPA, highlight link, and goals."></textarea>
+          </div>
+          <div style="margin-top:10px; display:flex; gap:10px; align-items:center;">
+            <button class="btn primary" type="submit">Send</button>
+            <span id="status" style="color: var(--muted);"></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      © <span id="year"></span> Redwood Valley Lacrosse School
+    </div>
+  </footer>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple fake submit handler
+    const form = document.getElementById('infoForm');
+    const status = document.getElementById('status');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      status.textContent = 'Submitting…';
+
+      // Simulate network delay
+      await new Promise((r) => setTimeout(r, 600));
+
+      const data = Object.fromEntries(new FormData(form).entries());
+      console.log('Form data:', data); // Replace with your backend call
+
+      status.textContent = "Thanks! We'll be in touch.";
+      form.reset();
+    });
+  </script>
+</body>
+</html>
